@@ -30,7 +30,12 @@ const eslintConfig = [
       "no-unused-vars": "off",
       "no-undef": "warn",
       "@typescript-eslint/no-explicit-any": "off",
-      "prettier/prettier": "error",
+      "prettier/prettier": [
+        "error",
+        {
+          endOfLine: "auto",
+        },
+      ],
     },
   }),
 ];
